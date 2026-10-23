@@ -252,42 +252,37 @@ public class Arrays{
 
 
 // // reverse an array.
-// import java.util.*;
-// public class Arrays {
+import java.util.*;
+public class Arrays {
 
-//     public static void printArray(int arr[]){
-//         for (int i = 0 ; i < arr.length ; i++){
-//             System.out.print(arr[i] + " ");
-//         }
-//     }
+    public static void printArray(int arr[]){
+        for (int i = 0 ; i < arr.length ; i++){
+            System.out.print(arr[i] + " ");
+        }
+    }
 
-//     public static void reverse(int arr[]){
-//         int start = 0;
-//         int end = arr.length-1 ;
+    public static void reverse(int arr[]){
+        int start = 0;
+        int end = arr.length-1 ;
         
-//         while(start<end){
-//             int t = arr[start];
-//             arr[start]=arr[end];
-//             arr[end] = t;
-//             start++;
-//             end--;
-//         }
+        while(start<end){
+            int t = arr[start];
+            arr[start]=arr[end];
+            arr[end] = t;
+            start++;
+            end--;
+        }
        
-//     }
-//     public static void main(String args[]){
+    }
+    public static void main(String args[]){
 
-//         Scanner sc = new Scanner (System.in);
+        Scanner sc = new Scanner (System.in);
+        int arr [] = {2,4,6,8,10};
 
-
-//         int arr [] = {2,4,6,8,10};
-
-//         reverse(arr);
-
-
-//         printArray(arr);
-
-//     }
-// }
+        reverse(arr);
+        printArray(arr);
+    }
+}
 
 
 

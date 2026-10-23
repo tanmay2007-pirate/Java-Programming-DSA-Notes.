@@ -591,6 +591,212 @@
 
 
 
+// HOME WORK PROBLEMS.
+
+
+// // Q1
+// public class recursion{
+
+//     public static void occurances(int arr[] , int key,int idx){
+
+//         if(idx == arr.length){
+//             return;
+//         }
+
+//         if(arr[idx] == key){
+//             System.out.print(idx+" ");
+//             occurances(arr,key,idx+1);
+//         }else{
+//             occurances(arr,key,idx+1);
+//         }
+
+//     }
+//     public static void main(String args[]){
+
+//         int arr[ ] = {3, 2, 4, 5, 6, 2, 7, 2, 2};
+//         int key = 2;
+
+//         occurances(arr,key,0);
+//     }
+// }
+
+
+
+
+
+
+
+
+
+
+
+//Q3
+
+// public class recursion{
+
+//     public static int len(String str){
+
+//         if(str.length() == 0){
+//             return 0;
+//         }
+       
+//         return len(str.substring(1))+1 ;
+//     }
+//     public static void main(String args[]){
+
+//         String str = " hi  hello how are you";
+
+//         System.out.println(str.length());
+
+//         System.out.println(len(str));
+//     }
+// }
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+// Q2. You are given a number (eg - 2019), convert it into a String of english like
+// “two zero one nine”. Use a recursive function to solve this problem.
+
+// public class recursion{
+
+//     static String digits[] = {"zero" , "one","two","three","four","five","six","seven","eight","nine","ten"};
+
+//     public static void english(int number){
+
+//         if(number == 0){
+//             return;
+//         }
+
+//         int lastdigit = number % 10;
+
+//         english(number/10);
+
+//         System.out.print(digits[lastdigit]+" ");
+
+
+//     }
+//     public static void main(String args[]){
+
+//         english(3456);
+//     }
+// }
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+// Q4.We are given a string S, we need to find the count of all contiguous substrings
+// starting and ending with the same character.
+
+// public class recursion{
+
+    
+
+//     public static int substringcount(String str , int i , int j, int n){
+
+//         //base cases
+
+//         if(n == 1){
+//             return 1;
+//         }
+//         if(n<=0){
+//             return 0;
+//         }
+
+//         int ans = substringcount(str,i+1,j,n-1)+substringcount(str,i,j-1,n-1)-substringcount(str,i+1,j-1,n-2);
+
+//         if(str.charAt(i) == str.charAt(j)){
+//             ans++;
+//         }
+       
+//         return ans;
+
+
+//     }
+//     public static void main(String args[]){
+
+//        String str = "abcab";
+
+//        System.out.println(substringcount(str,0,str.length()-1,str.length()));
+
+//     }
+// }
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+//Q5   TOWER OF HANOI (Important!)
+// You have 3 towers and N disks of different sizes which can slide onto any tower. The puzzle
+// starts with disks sorted in ascending order of size from top to bottom (i.e., each disk sits on
+// top of an even larger one).
+
+
+
+// public class recursion{
+
+//     public static void towerofhanoi(int n , String src , String helper , String dest){
+
+//         //base case 
+//         if(n == 1){
+//             System.out.println("transfer disk" + n +"from" +src +"to" + dest);
+//             return;
+//         }
+
+//         towerofhanoi(n-1 , src , dest , helper);
+
+//         System.out.println("transfer disk" + n +"from" +src +"to" + dest);
+
+//         towerofhanoi(n-1 , helper , src , dest);
+//     }
+//     public static void main(String args[]){
+
+//         towerofhanoi(3,"source","helper","destination");
+
+//     }
+// }
+
 
 
 
