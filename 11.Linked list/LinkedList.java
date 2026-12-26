@@ -179,7 +179,7 @@ public class LinkedList {
         while(curr != null){
             next = curr.next;
             curr.next = prev;
-            prev =curr;
+            prev = curr;
             curr = next;
         }
         head = prev;
